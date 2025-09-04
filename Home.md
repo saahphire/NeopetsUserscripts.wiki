@@ -1,1 +1,1 @@
-Welcome to the NeopetsUserscripts wiki!
+See the sidebar for navigation. Enjoy the scripts!
