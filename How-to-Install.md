@@ -6,9 +6,9 @@ Having an extension that allows custom scripts to be run in each page is a requi
 My scripts require GM4. That means most _monkey extensions are compatible with them.
 
 The following extensions are known to be compatible with my scripts (ordered from most to least recommended):
-- Firefox: [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/), [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
-- Chrome: [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-- Opera, Opera GX: [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
+- Firefox: [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/), [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
+- Chrome: [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+- Opera, Opera GX: [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
 - iOS/MacOS Safari: [Tampermonkey](https://apps.apple.com/us/app/tampermonkey/id6738342400)
 
 # Adding a New Userscript
@@ -22,6 +22,9 @@ The following extensions are known to be compatible with my scripts (ordered fro
 
 ## FireMonkey
 <img width="296" height="560" alt="image" src="https://github.com/user-attachments/assets/3802ce83-e390-4a32-a1e8-1eddab2f31ec" />
+
+## ScriptCat
+<img width="320" height="368" alt="image" src="https://github.com/user-attachments/assets/c7697adb-35f6-4f9f-ab35-b64abcd50245" />
 
 ## Violentmonkey
 <img width="316" height="119" alt="image" src="https://github.com/user-attachments/assets/756fc7d1-c770-46cd-bb96-70d96fa72c7b" />
