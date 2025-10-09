@@ -7,8 +7,8 @@ My scripts require GM4. That means most _monkey extensions are compatible with t
 
 The following extensions are known to be compatible with my scripts (ordered from most to least recommended):
 - Firefox: [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/), [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
-- Chrome: [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-- Opera, Opera GX: [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
+- Chrome: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+- Opera, Opera GX: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
 - iOS/MacOS Safari: [Tampermonkey](https://apps.apple.com/us/app/tampermonkey/id6738342400)
 
 # Adding a New Userscript
