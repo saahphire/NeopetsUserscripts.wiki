@@ -3,15 +3,19 @@ Up to date installation instructions can be found in each extension's docs, but 
 # Userscripts Extensions
 Having an extension that allows custom scripts to be run in each page is a requirement.
 
-My scripts require GM4. That means most _monkey extensions are compatible with them.
+My scripts require GM4. That means most extensions are compatible with them.
 
 The following extensions are known to be compatible with my scripts (ordered from most to least recommended):
 - Firefox: [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/), [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
 - Chrome: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 - Opera, Opera GX: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
-- iOS/MacOS Safari: [Tampermonkey](https://apps.apple.com/us/app/tampermonkey/id6738342400)
+- iOS Safari: [Stay](https://apps.apple.com/app/id1591620171), [Userscripts](https://apps.apple.com/app/id1463298887)
+- iOS Browsers (not extensions): [Focus](https://apps.apple.com/app/id1631941898)
+- MacOS Safari: [Stay](https://apps.apple.com/app/id1591620171), [Userscripts](https://apps.apple.com/app/id1463298887)
 
-# Adding a New Userscript
+I can't make a guide for Mac. Steps might be similar to the iOS guides.
+
+# Adding a New Userscript (Desktop)
 <img width="256" height="137" alt="image" src="https://github.com/user-attachments/assets/e5b28773-9040-48f8-ac3d-99b80b2ebabb" />
 
 1. Copy the script you want by clicking the copy button on the top right of the code
@@ -34,3 +38,38 @@ The following extensions are known to be compatible with my scripts (ordered fro
 
 ## Tampermonkey
 <img width="242" height="365" alt="image" src="https://github.com/user-attachments/assets/825f9858-95c1-46bc-8e11-f89bbed378ef" />
+
+# Adding a New Userscript (iOS)
+For Safari extensions, remember to enable the extension after downloading it.
+
+## Userscripts
+If you go to the Userscripts app and tap on the folder name, you'll be directed to that folder in your Files app. That's where you should save each userscript file (rather than copy and paste its contents). Files should end in .js, if they don't end in .js you're downloading the wrong thing.
+
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/c8056211-3eaa-46d2-a1ef-fbd8049fdaae" />
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/db3f3708-424e-40ce-a004-a7c166a31548" />
+
+## Stay
+Go to the Stay app, select the </> tab, and click on the + button.
+
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/90133827-8b1e-483c-a9f5-83c001c472af" />
+
+Select "New Userscript" to copy and paste and userscript's contents.
+
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/793d5c81-769f-4874-9b1f-b0b8686feafd" />
+
+You can also import by link by going to one of my files and copying the link of View. Do not try to copy and paste a page's address if you see anything other than a script in plain text, such as an image.
+
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/2619a9dc-2cf5-43ec-b031-be1c692fab42" />
+
+## Focus
+Note that Focus is a browser, not a Safari extension. It can't be used with other Safari extensions.
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/7430308b-83c8-4ae0-acea-9c54f97e52b7" />
+
+Select "Add Directly" to copy and paste an userscript's contents.
+
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/02e03aee-ed04-4d5d-adda-6cbbff5fea43" />
+
+You can also import by URL by going to one of my files and copying the link of View. Do not try to copy and paste a page's address if you see anything other than a script in plain text, such as an image.
+
+<img width="750" height="1334" alt="image" src="https://github.com/user-attachments/assets/2619a9dc-2cf5-43ec-b031-be1c692fab42" />
+
