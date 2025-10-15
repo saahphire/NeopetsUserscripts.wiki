@@ -59,6 +59,15 @@ Adds a link to your gallery's "edit description" page under the Shop link.
 - Adds the pet's name to the title when editing its petpage or petlookup
 <img width="1046" height="362" alt="image" src="https://github.com/user-attachments/assets/6dcc6668-accc-4790-a516-b0b24bc83e7a" />
 
+# [Lottery Numbers Generator](https://github.com/saahphire/NeopetsUserscripts/blob/testing/lottery.js)
+- Generates numbers for you to play in the lottery
+- Ensures these numbers are only repeated the minimum possible amount of times between different tickets
+- Buys and generates at the same time
+- Adds a button for you to buy your lucky numbers instead of random ones. The button disappears after you buy them.
+- Adds both buttons to a fixed location so you don't have to move your mouse between tickets
+- Makes both buttons unclickable while the server is processing your request so it doesn't give you an error page
+- Actually works.
+
 # [Muted Wheels](https://github.com/saahphire/NeopetsUserscripts/blob/main/mutedWheels.js)
 Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-tic sound and don't create an audio element for each tic.
 
@@ -70,8 +79,23 @@ Stores and displays your last 100 sent neomails.
 Moves the "Save Changes" button when previewing a pet page so it's always visible in the top left corner of the screen
 <img width="498" height="342" alt="image" src="https://github.com/user-attachments/assets/d38736e8-abfa-4c48-bd2d-77aee026e8ef" />
 
+# [Remove Premium Reminders](https://github.com/saahphire/NeopetsUserscripts/blob/main/removePremiumReminders.js)
+Removes most of the reminders throughout the website that Premium includes a feature you don't have. This doesn't touch any ads.
+
 # [Remove Tales of Dacardia, Faerie Fragments Spam](https://github.com/saahphire/NeopetsUserscripts/blob/main/removeToDFFSpam.js)
 Selects all "Special Reward Unlocked!" neomails, chooses "Delete messages", and focuses the "Go!" button so you only have to press Enter to delete all spammy neomails.
+
+# [Sidebar](https://github.com/saahphire/NeopetsUserscripts/blob/testing/sidebar.js)
+Requires two external libraries.
+- Adds a sidebar to every page in Neopets that has a header (so, excluding pet pages, error pages, and glitch pages)
+- Adds a Settings button to the sidebar, allowing you to customize its appearance and add buttons to it
+- Allows you to choose any url or valid CSS image as the background image, as well as your Neopets theme's image
+- Allows you to use multiple background images (or their sources), separated by a comma and space (", "). The first image is at the bottom layer, the last image is at the top. The background at the very bottom comes from your Neopets theme. If you want it to be the only background, leave Background Images empty.
+- Validates your URL, adding "https://www.neopets.com/" in front of your relative URLs. You shouldn't be using them! They break in the NC mall and premium pages! This attempts to convert them to absolute URLs.
+- Allows you to leave the URL blank to make the "button" act as a divider instead. It'll no longer link anywhere, and can have a different color and opacity.
+- Allows you to pick an Iconify icon for each button. You can browse their collection of over 200,000 open source icons here: https://icon-sets.iconify.design/ (FontAwesome is obsolete paywalled bloatware)
+- Allows you to pick the maximum icon size for icons, but note that since evrything, including icon spacing, is based on that size, increasing it when you have too many icons will make the icons smaller (!)
+- Allows you to drag and drop buttons in the Settings window to adjust their order in real time
 
 # [Trading Post Buttons](https://github.com/saahphire/NeopetsUserscripts/blob/main/tradingPostButtons.js)
 Adds two buttons next to every username in the Trading Post: one to see more trades by that user, another to neomail them.
