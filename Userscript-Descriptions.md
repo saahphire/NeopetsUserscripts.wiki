@@ -1,6 +1,39 @@
+# [Alert and Post Notifications](https://github.com/saahphire/NeopetsUserscripts/blob/main/alertPostNotifications.js)
+Sends a native browser notification whenever one of these is enabled and happens:
+- You receive an alert (there's an option to ignore TNT neomails)
+- You refresh the page in your guild board and there's a new post in it
+- You refresh the page in a board topic and there's a new post in it
+- You get a random event
+
 # [Avatars in Reverse Order](https://github.com/saahphire/NeopetsUserscripts/blob/main/avatarsInReverseOrder.js)
 Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars are before normal avatars and the most recent avatars are shown first.
 <img width="605" height="788" alt="image" src="https://github.com/user-attachments/assets/565255d8-1527-48c9-ba5b-5b362c6fffeb" />
+
+# [Another Bank Improvement Script](https://github.com/saahphire/NeopetsUserscripts/blob/main/bankImprovement.js)
+- Adds a "Deposit All" button that deposits every neopoint in your hand
+- Adds a "Deposit Round" button that deposits the biggest possible multiple of 10,000 neopoints. If you have 123,456 neopoints, clicking it deposits 120,000 neopoints and leaves you with 3,456 neopoints on hand.
+- Removes the "Don't withdraw too many times" and "No daily limit on deposits" texts.
+- Adds withdrawal options: "All", 15k, 50k, 100k, 600k, and 1kk.
+- Remembers your PIN.
+- Disables the Deposit and Withdraw buttons if you haven't collected interest today. Re-enables them once you do.
+- Moves the interest area lower than deposit and withdraw after you collect interest
+- Turns the account upgrade area into an accordion if you don't have enough neopoints to upgrade.
+- Adds the amount of neopoints you lack to upgrade (given your neopoints on hand and in the bank, but not the till) to the title of the account upgrade area.
+- Moves the account upgrade area to the top if you have enough neopoints to upgrade. There's never any reason not to.
+- Removes the account upgrade area if you're fully upgraded.
+- Converts typed "k" into 000, and "m" into 000000
+
+# [Battledome Item Logger](https://github.com/saahphire/NeopetsUserscripts/blob/main/bdItemLogger.js
+- Remembers every item you have received as a prize for battledome fights
+- Adds a button to [the Records page](https://www.neopets.com/dome/record.phtml) so you can see them
+- Allows you to filter by start and end time and date
+- Allows you to copy all results by clicking the monotype text
+- Configurable result formatting (edit resultFormat)
+- Configurable time formatting (edit timeFormat)
+
+Both results and filters are in NST. The start filter is inclusive, the end filter is not (filtering from X to Y includes X but not Y).
+
+This was originally made for the guild [Keepers of Neopia](https://www.neopets.com/~dezys_baby)'s November 2025 Keeper Kombat challenge, but maybe others will find it useful.
 
 # [Bigger SVG](https://github.com/saahphire/NeopetsUserscripts/blob/main/biggerSVG.js)
 Resizes a SVG to 1920px wide, if you're seeing it as its own page (the address in your address bar starts with images.neopets.com and ends with .svg)
@@ -23,6 +56,9 @@ Note: I can't test it in the Ninja Training School. I'm just guessing it might w
 - `locale`: The language you play Neopets in. Only makes a difference in the Quick Sort and SDB pages, which is why Chinese (simplified/traditional), Japanese, and Korean aren't options. As far as I can tell, Quick Sort and the SDB are completely broken for these languages. Possible values are `english`,  `nederlands`, `portugues`, `portugues_ok`, `deutsch`, `francais`, `italiano`, `espanol`, and `espanol_ok`. For Portuguese and Spanish, if the letter í is displayed as í, use the `_ok` variant; if it's displayed as �, use the default variant.
 <img width="493" height="301" alt="image" src="https://github.com/user-attachments/assets/bf368a2e-d776-4094-b36f-7b0377fced8e" />
 
+# [Count Posts](https://github.com/saahphire/NeopetsUserscripts/blob/main/countPosts.js)
+Adds a button under every board/guild post to start a counter. Once you press it and transverse all pages between then and now, counts how many posts you have made ever since that reference post (inclusive).
+
 # [Daily Quest Links](https://github.com/saahphire/NeopetsUserscripts/blob/main/dailyQuestLinks.js)
 Adds links to the description of each daily quest, leading to pages where you can complete each mission. The "Purchase Item" link is a direct link to the purchase of a 5NP Icy Snowball, with no prior confirmation.
 
@@ -30,6 +66,14 @@ Adds links to the description of each daily quest, leading to pages where you ca
 Adds a link to your gallery's "edit description" page under the Shop link.
 <img width="114" height="161" alt="image" src="https://github.com/user-attachments/assets/06864e82-8d87-4aec-b6a4-0919a5e06764" />
 <img width="176" height="340" alt="image" src="https://github.com/user-attachments/assets/5f20d812-b1c8-4621-94d8-887bb7b0fc58" />
+
+# [Godori Pop-Ups Begone](https://github.com/Saah7/NeopetsUserscripts/blob/main/godoriPopupsBegone.js)
+- Removes every pop-up from the Godori game
+- Allows you to forfeit bypassing the confirmation dialog
+- Moves any text from the non-confirmation pop-ups to a collapsible log
+- Moves the Godori help text to a collapsible details element
+<details><summary>Like this</summary>This is collapsible</details>
+<img width="778" height="157" alt="image" src="https://github.com/user-attachments/assets/c14841d3-3ab5-47ca-91db-7dc3525fa5df" />
 
 # [Grarrl Keno Helper](https://github.com/saahphire/NeopetsUserscripts/blob/main/grarrlKenoHelper.js)
 - Autofills the bet of your choice (default 1 NP)
@@ -42,13 +86,11 @@ Adds a link to your gallery's "edit description" page under the Shop link.
 - Adds text next to the page title saying how many guesses you got right
 <img width="808" height="707" alt="image" src="https://github.com/user-attachments/assets/9901d0aa-8eb0-414b-bea0-b1879cf847da" /><img width="810" height="706" alt="image" src="https://github.com/user-attachments/assets/eebc2b1b-38f0-4941-b56c-e27edd8f2ed0" />
 
-# [Godori Pop-Ups Begone](https://github.com/Saah7/NeopetsUserscripts/blob/main/godoriPopupsBegone.js)
-- Removes every pop-up from the Godori game
-- Allows you to forfeit bypassing the confirmation dialog
-- Moves any text from the non-confirmation pop-ups to a collapsible log
-- Moves the Godori help text to a collapsible details element
-<details><summary>Like this</summary>This is collapsible</details>
-<img width="778" height="157" alt="image" src="https://github.com/user-attachments/assets/c14841d3-3ab5-47ca-91db-7dc3525fa5df" />
+# [Grayscale Forgotten Shore](https://github.com/saahphire/NeopetsUserscripts/blob/main/grayscaleForgottenShore.js)
+Makes the Forgotten Shore image black and white when there's nothing to be found.
+
+# [Highlight Wearables in Quick Stock](https://github.com/saahphire/NeopetsUserscripts/blob/main/highlightWearablesInQuickStock.js)
+Makes the background color of any wearables in your Quick Stock blue (the same shade as in your SDB). If you set autoSelectCloset to true, automatically selects "Closet" for all of them.
 
 # [Improve Page Titles](https://github.com/saahphire/NeopetsUserscripts/blob/main/improvePageTitles.js)
 - Removes the prefix "Neopets - " from each page title (the tab/window's name)
@@ -78,6 +120,13 @@ Stores and displays your last 100 sent neomails.
 # [Pet Page Save Changes](https://github.com/saahphire/NeopetsUserscripts/blob/main/petpageSaveChanges.js)
 Moves the "Save Changes" button when previewing a pet page so it's always visible in the top left corner of the screen
 <img width="498" height="342" alt="image" src="https://github.com/user-attachments/assets/d38736e8-abfa-4c48-bd2d-77aee026e8ef" />
+
+# [Quicker Fishing Vortex Pet Change](https://github.com/saahphire/NeopetsUserscripts/blob/main/quickerFishingPetChange.js)
+- Adds buttons to quickly change pets at Ye Olde Fishing Vortex.
+- You can change pets from the item reward page. The page will reload and you'll have fished with the new pet. That means you only need one click per pet to fish.
+- Updates your list of pets automatically when you visit the Vortex, but not when you re-fish. Because of that, it takes no time at all to show your buttons on re-fishing.
+- Adds a nice spinner while changing pets.
+- Makes it clear which pet is your active right now.
 
 # [Remove Premium Reminders](https://github.com/saahphire/NeopetsUserscripts/blob/main/removePremiumReminders.js)
 Removes most of the reminders throughout the website that Premium includes a feature you don't have. This doesn't touch any ads.
