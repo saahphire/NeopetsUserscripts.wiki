@@ -6,12 +6,14 @@ Having an extension that allows custom scripts to be run in each page is a requi
 My scripts require GM4. That means most extensions are compatible with them.
 
 The following extensions are known to be compatible with my scripts (ordered from most to least recommended):
-- Firefox: [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/), [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
+- Firefox: [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/)\*, [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
 - Chrome: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 - Opera, Opera GX: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
 - iOS Safari: [Stay](https://apps.apple.com/app/id1591620171), [Userscripts](https://apps.apple.com/app/id1463298887)
 - iOS Browsers (not extensions): [Focus](https://apps.apple.com/app/id1631941898)
 - MacOS Safari: [Stay](https://apps.apple.com/app/id1591620171), [Userscripts](https://apps.apple.com/app/id1463298887)
+
+\* FireMonkey is less recommended than ScriptCat if you either install other people's userscripts (needs additional setup to work with jQuery userscripts) or play Neopets in other browsers. If you only use my userscripts and only use Firefox, FireMonkey is more recommended.
 
 I can't make a guide for Mac. Steps might be similar to the iOS guides.
 
