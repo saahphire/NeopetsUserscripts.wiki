@@ -24,7 +24,9 @@ Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars 
 - Removes the account upgrade area if you're fully upgraded.
 - Converts typed "k" into 000, and "m" into 000000
 
-# [Battledome Item Logger](https://github.com/saahphire/NeopetsUserscripts/blob/main/bdItemLogger.js
+<img width="1073" height="722" alt="image" src="https://github.com/user-attachments/assets/9ff24818-9a06-4f38-b685-a6fe7568c4f3" />
+
+# [Battledome Item Logger](https://github.com/saahphire/NeopetsUserscripts/blob/main/bdItemLogger.js)
 - Remembers every item you have received as a prize for battledome fights
 - Adds a button to [the Records page](https://www.neopets.com/dome/record.phtml) so you can see them
 - Allows you to filter by start and end time and date
@@ -35,6 +37,8 @@ Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars 
 Both results and filters are in NST. The start filter is inclusive, the end filter is not (filtering from X to Y includes X but not Y).
 
 This was originally made for the guild [Keepers of Neopia](https://www.neopets.com/~dezys_baby)'s November 2025 Keeper Kombat challenge, but maybe others will find it useful.
+
+<img width="556" height="295" alt="image" src="https://github.com/user-attachments/assets/85b3c42a-edf9-410c-bd9f-6e9de8afd431" />
 
 # [Bigger SVG](https://github.com/saahphire/NeopetsUserscripts/blob/main/biggerSVG.js)
 Resizes a SVG to 1920px wide, if you're seeing it as its own page (the address in your address bar starts with images.neopets.com and ends with .svg)
@@ -62,8 +66,13 @@ Note: I can't test it in the Ninja Training School. I'm just guessing it might w
 # [Count Posts](https://github.com/saahphire/NeopetsUserscripts/blob/main/countPosts.js)
 Adds a button under every board/guild post to start a counter. Once you press it and transverse all pages between then and now, counts how many posts you have made ever since that reference post (inclusive).
 
+<img width="535" height="223" alt="image" src="https://github.com/user-attachments/assets/b3f02dc8-d386-45ca-9743-6c6854ff7fb2" />
+<img width="184" height="332" alt="image" src="https://github.com/user-attachments/assets/b59a5d51-c2b1-4ff4-9ba4-f145cb8cc860" />
+
 # [Daily Quest Links](https://github.com/saahphire/NeopetsUserscripts/blob/main/dailyQuestLinks.js)
 Adds links to the description of each daily quest, leading to pages where you can complete each mission. The "Purchase Item" link is a direct link to the purchase of a 5NP Icy Snowball, with no prior confirmation.
+
+<img width="1023" height="862" alt="image" src="https://github.com/user-attachments/assets/26275fd4-09c1-411e-9188-f861a06f2d37" />
 
 # [Favorite Battledome Opponent](https://github.com/saahphire/NeopetsUserscripts/blob/main/favoriteBDOpponent.js)
 Allows you to favorite opponents in the Battledome and filter by favorited. Has an option to filter by default as soon as you open the fight page.
@@ -100,8 +109,12 @@ Adds a link to your gallery's "edit description" page under the Shop link.
 # [Grayscale Forgotten Shore](https://github.com/saahphire/NeopetsUserscripts/blob/main/grayscaleForgottenShore.js)
 Makes the Forgotten Shore image black and white when there's nothing to be found.
 
+<img width="811" height="640" alt="image" src="https://github.com/user-attachments/assets/6e9ec389-c2b6-4fc8-b044-9aaa13a444bc" />
+
 # [Highlight Wearables in Quick Stock](https://github.com/saahphire/NeopetsUserscripts/blob/main/highlightWearablesInQuickStock.js)
 Makes the background color of any wearables in your Quick Stock blue (the same shade as in your SDB). If you set autoSelectCloset to true, automatically selects "Closet" for all of them.
+
+<img width="808" height="148" alt="image" src="https://github.com/user-attachments/assets/ba03385e-819c-455e-a41e-a430f3a97539" />
 
 # [Improve Page Titles](https://github.com/saahphire/NeopetsUserscripts/blob/main/improvePageTitles.js)
 - Removes the prefix "Neopets - " from each page title (the tab/window's name)
@@ -120,7 +133,8 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 - Adds a button for you to buy your lucky numbers instead of random ones. The button disappears after you buy them.
 - Adds both buttons to a fixed location so you don't have to move your mouse between tickets
 - Makes both buttons unclickable while the server is processing your request so it doesn't give you an error page
-- Actually works.
+
+<img width="597" height="618" alt="image" src="https://github.com/user-attachments/assets/6268f777-b169-447f-92dc-b6163b1c0992" />
 
 # [Muted Wheels](https://github.com/saahphire/NeopetsUserscripts/blob/main/mutedWheels.js)
 Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-tic sound and don't create an audio element for each tic.
@@ -142,6 +156,8 @@ Moves the "Save Changes" button when previewing a pet page so it's always visibl
 - Adds a nice spinner while changing pets.
 - Makes it clear which pet is your active right now.
 
+<img width="643" height="369" alt="image" src="https://github.com/user-attachments/assets/c180811d-5eaa-4ccb-9121-3a358f78643c" />
+
 # [Remove Premium Reminders](https://github.com/saahphire/NeopetsUserscripts/blob/main/removePremiumReminders.js)
 Removes most of the reminders throughout the website that Premium includes a feature you don't have. This doesn't touch any ads.
 
@@ -159,6 +175,8 @@ Requires two external libraries.
 - Allows you to pick an Iconify icon for each button. You can browse their collection of over 200,000 open source icons here: https://icon-sets.iconify.design/ (FontAwesome is obsolete paywalled bloatware)
 - Allows you to pick the maximum icon size for icons, but note that since evrything, including icon spacing, is based on that size, increasing it when you have too many icons will make the icons smaller (!)
 - Allows you to drag and drop buttons in the Settings window to adjust their order in real time
+
+<img width="1317" height="1000" alt="image" src="https://github.com/user-attachments/assets/83d3d365-248e-425e-b6bb-041ca960d8d0" />
 
 # [Trading Post Buttons](https://github.com/saahphire/NeopetsUserscripts/blob/main/tradingPostButtons.js)
 Adds two buttons next to every username in the Trading Post: one to see more trades by that user, another to neomail them.
