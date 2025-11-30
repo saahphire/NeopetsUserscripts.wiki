@@ -62,6 +62,10 @@ Adds a button under every board/guild post to start a counter. Once you press it
 # [Daily Quest Links](https://github.com/saahphire/NeopetsUserscripts/blob/main/dailyQuestLinks.js)
 Adds links to the description of each daily quest, leading to pages where you can complete each mission. The "Purchase Item" link is a direct link to the purchase of a 5NP Icy Snowball, with no prior confirmation.
 
+# [Favorite Battledome Opponent](https://github.com/saahphire/NeopetsUserscripts/blob/main/favoriteBDOpponent.js)
+Allows you to favorite opponents in the Battledome and filter by favorited. Has an option to filter by default as soon as you open the fight page.
+<img width="561" height="354" alt="image" src="https://github.com/user-attachments/assets/50f27718-3fe9-440c-b3ac-b67dfae21996" />
+
 # [Gallery Link](https://github.com/saahphire/NeopetsUserscripts/blob/main/galleryLink.js)
 Adds a link to your gallery's "edit description" page under the Shop link.
 <img width="114" height="161" alt="image" src="https://github.com/user-attachments/assets/06864e82-8d87-4aec-b6a4-0919a5e06764" />
