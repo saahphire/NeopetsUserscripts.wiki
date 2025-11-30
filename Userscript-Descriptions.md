@@ -149,6 +149,11 @@ Moves the "Save Changes" button when previewing a pet page so it's always visibl
 
 <img width="498" height="342" alt="image" src="https://github.com/user-attachments/assets/d38736e8-abfa-4c48-bd2d-77aee026e8ef" />
 
+# [Quest Improvements](https://github.com/saahphire/NeopetsUserscripts/blob/main/questImprovements.js)
+Adds an estimated price (taken from itemDB) to items requested by any quest in the website, including random faerie quests. Adds a link to the Shop Wizard in the item's name. Remembers the Esophagor's answers and autofills them for the Brain Tree. Adds a button to and from the Esophagor/Brain Tree.
+
+<img width="780" height="662" alt="image" src="https://github.com/user-attachments/assets/f82c3d30-8384-423c-88c2-60a391d447fa" />
+
 # [Quicker Fishing Vortex Pet Change](https://github.com/saahphire/NeopetsUserscripts/blob/main/quickerFishingPetChange.js)
 - Adds buttons to quickly change pets at Ye Olde Fishing Vortex.
 - You can change pets from the item reward page. The page will reload and you'll have fished with the new pet. That means you only need one click per pet to fish.
