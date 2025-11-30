@@ -7,6 +7,7 @@ Sends a native browser notification whenever one of these is enabled and happens
 
 # [Avatars in Reverse Order](https://github.com/saahphire/NeopetsUserscripts/blob/main/avatarsInReverseOrder.js)
 Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars are before normal avatars and the most recent avatars are shown first.
+
 <img width="605" height="788" alt="image" src="https://github.com/user-attachments/assets/565255d8-1527-48c9-ba5b-5b362c6fffeb" />
 
 # [Another Bank Improvement Script](https://github.com/saahphire/NeopetsUserscripts/blob/main/bankImprovement.js)
@@ -37,6 +38,7 @@ This was originally made for the guild [Keepers of Neopia](https://www.neopets.c
 
 # [Bigger SVG](https://github.com/saahphire/NeopetsUserscripts/blob/main/biggerSVG.js)
 Resizes a SVG to 1920px wide, if you're seeing it as its own page (the address in your address bar starts with images.neopets.com and ends with .svg)
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bd81436e-71d4-4b0d-882c-71089ae763d6" />
 
 # [Codestone Tracker](https://github.com/Saah7/NeopetsUserscripts/blob/main/codestoneTracker.js)
@@ -54,6 +56,7 @@ Note: I can't test it in the Ninja Training School. I'm just guessing it might w
 - `iWantToRemoveCodestonesFromMySDBWithAClick`: `true` adds a link to each codestone you own that allows you to retrieve it from your SDB without leaving the Training School status page. `false` adds another link in its place, to search for that codestone in your SDB in a new tab.
 - `pin`: Your PIN, or set it to `''` if you don't have a PIN in the SDB. If you don't want to use your PIN at all, see the configuration above.
 - `locale`: The language you play Neopets in. Only makes a difference in the Quick Sort and SDB pages, which is why Chinese (simplified/traditional), Japanese, and Korean aren't options. As far as I can tell, Quick Sort and the SDB are completely broken for these languages. Possible values are `english`,  `nederlands`, `portugues`, `portugues_ok`, `deutsch`, `francais`, `italiano`, `espanol`, and `espanol_ok`. For Portuguese and Spanish, if the letter í is displayed as í, use the `_ok` variant; if it's displayed as �, use the default variant.
+
 <img width="493" height="301" alt="image" src="https://github.com/user-attachments/assets/bf368a2e-d776-4094-b36f-7b0377fced8e" />
 
 # [Count Posts](https://github.com/saahphire/NeopetsUserscripts/blob/main/countPosts.js)
@@ -64,10 +67,12 @@ Adds links to the description of each daily quest, leading to pages where you ca
 
 # [Favorite Battledome Opponent](https://github.com/saahphire/NeopetsUserscripts/blob/main/favoriteBDOpponent.js)
 Allows you to favorite opponents in the Battledome and filter by favorited. Has an option to filter by default as soon as you open the fight page.
+
 <img width="561" height="354" alt="image" src="https://github.com/user-attachments/assets/50f27718-3fe9-440c-b3ac-b67dfae21996" />
 
 # [Gallery Link](https://github.com/saahphire/NeopetsUserscripts/blob/main/galleryLink.js)
 Adds a link to your gallery's "edit description" page under the Shop link.
+
 <img width="114" height="161" alt="image" src="https://github.com/user-attachments/assets/06864e82-8d87-4aec-b6a4-0919a5e06764" />
 <img width="176" height="340" alt="image" src="https://github.com/user-attachments/assets/5f20d812-b1c8-4621-94d8-887bb7b0fc58" />
 
@@ -77,6 +82,7 @@ Adds a link to your gallery's "edit description" page under the Shop link.
 - Moves any text from the non-confirmation pop-ups to a collapsible log
 - Moves the Godori help text to a collapsible details element
 <details><summary>Like this</summary>This is collapsible</details>
+
 <img width="778" height="157" alt="image" src="https://github.com/user-attachments/assets/c14841d3-3ab5-47ca-91db-7dc3525fa5df" />
 
 # [Grarrl Keno Helper](https://github.com/saahphire/NeopetsUserscripts/blob/main/grarrlKenoHelper.js)
@@ -88,6 +94,7 @@ Adds a link to your gallery's "edit description" page under the Shop link.
 - Styles both buttons to be bigger
 - Instantly shows results once the page loads
 - Adds text next to the page title saying how many guesses you got right
+
 <img width="808" height="707" alt="image" src="https://github.com/user-attachments/assets/9901d0aa-8eb0-414b-bea0-b1879cf847da" /><img width="810" height="706" alt="image" src="https://github.com/user-attachments/assets/eebc2b1b-38f0-4941-b56c-e27edd8f2ed0" />
 
 # [Grayscale Forgotten Shore](https://github.com/saahphire/NeopetsUserscripts/blob/main/grayscaleForgottenShore.js)
@@ -103,6 +110,7 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 - Renames the guild board to "<Name of your guild> Chat"
 - Renames your Shop Wizard title to "SW - Item Name"
 - Adds the pet's name to the title when editing its petpage or petlookup
+
 <img width="1046" height="362" alt="image" src="https://github.com/user-attachments/assets/6dcc6668-accc-4790-a516-b0b24bc83e7a" />
 
 # [Lottery Numbers Generator](https://github.com/saahphire/NeopetsUserscripts/blob/testing/lottery.js)
@@ -119,10 +127,12 @@ Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-t
 
 # [Outbox](https://github.com/saahphire/NeopetsUserscripts/blob/main/outbox.js)
 Stores and displays your last 100 sent neomails.
+
 <img width="811" height="294" alt="image" src="https://github.com/user-attachments/assets/f717d5ed-fa0a-4365-a284-3ee928105377" />
 
 # [Pet Page Save Changes](https://github.com/saahphire/NeopetsUserscripts/blob/main/petpageSaveChanges.js)
 Moves the "Save Changes" button when previewing a pet page so it's always visible in the top left corner of the screen
+
 <img width="498" height="342" alt="image" src="https://github.com/user-attachments/assets/d38736e8-abfa-4c48-bd2d-77aee026e8ef" />
 
 # [Quicker Fishing Vortex Pet Change](https://github.com/saahphire/NeopetsUserscripts/blob/main/quickerFishingPetChange.js)
@@ -152,4 +162,5 @@ Requires two external libraries.
 
 # [Trading Post Buttons](https://github.com/saahphire/NeopetsUserscripts/blob/main/tradingPostButtons.js)
 Adds two buttons next to every username in the Trading Post: one to see more trades by that user, another to neomail them.
+
 <img width="491" height="148" alt="image" src="https://github.com/user-attachments/assets/f96b2b59-4070-447a-8034-6b6111244be4" />
