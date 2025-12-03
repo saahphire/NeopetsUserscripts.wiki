@@ -183,6 +183,16 @@ Requires two external libraries.
 
 <img width="1317" height="1000" alt="image" src="https://github.com/user-attachments/assets/83d3d365-248e-425e-b6bb-041ca960d8d0" />
 
+# [Store All](https://github.com/saahphire/NeopetsUserscripts/blob/main/storeAll.js)
+- Selects "Closet" for every wearable item in your quickstock
+- Selects "Deposit" for all other items
+- Focuses the submit button so all you have to do is press Enter
+
+It doesn't conflict with my other script, Highlight Wearables in Quick Stock. As always, click twice on a radio
+button to cancel the item's placement in your deposit.
+
+<img width="823" height="428" alt="image" src="https://github.com/user-attachments/assets/ec4f0e4f-a876-4f56-a53a-856bd4d76b20" />
+
 # [Trading Post Buttons](https://github.com/saahphire/NeopetsUserscripts/blob/main/tradingPostButtons.js)
 Adds two buttons next to every username in the Trading Post: one to see more trades by that user, another to neomail them.
 
