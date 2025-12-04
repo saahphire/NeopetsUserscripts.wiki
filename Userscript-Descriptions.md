@@ -136,6 +136,15 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 
 <img width="597" height="618" alt="image" src="https://github.com/user-attachments/assets/6268f777-b169-447f-92dc-b6163b1c0992" />
 
+# [Move BD Pets to Top](https://github.com/saahphire/NeopetsUserscripts/blob/main/moveBDPetsToTop.js)
+- Orders pets by these statuses: Completed training > Awaiting payment > Not training > Currently training
+- Allows you to favorite a pet
+    - Favorite pets are not synchronized; you can favorite one pet in the Academy but not in the School.
+- Moves favorite pets to the top of each status, or has favorite pets act like a separate status that comes first
+- Scrolls your page to a pet's new location once you favorite/unfavorite them (can be turned off)
+
+<img width="612" height="901" alt="image" src="https://github.com/user-attachments/assets/937fcec5-df8f-4757-97a8-9f5b13147c23" />
+
 # [Muted Wheels](https://github.com/saahphire/NeopetsUserscripts/blob/main/mutedWheels.js)
 Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-tic sound and don't create an audio element for each tic.
 
