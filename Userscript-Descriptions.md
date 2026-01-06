@@ -40,6 +40,30 @@ This was originally made for the guild [Keepers of Neopia](https://www.neopets.c
 
 <img width="556" height="295" alt="image" src="https://github.com/user-attachments/assets/85b3c42a-edf9-410c-bd9f-6e9de8afd431" />
 
+# [Book and Food Tracker](https://github.com/saahphire/NeopetsUserscripts/blob/main/bookAndFoodTracker.js)
+- Updates the list of possible books and gourmet food regularly by retrieving itemDB's data
+  - Allows you to configure how often (in hours) the update happens. Default is 24h. I wouldn't go under 4h.
+- Adds a button to your pets' Gourmet Food, Book Award, and Booktastic Book Award lists to track/untrack them
+- Keeps track of the books tracked pets have read and food tracked pets have eaten
+  - If you read/eat something without the script active, revisit their list page to update it
+- Adds a border to the image of a book/food if it isn't in a tracked list yet (your pet hasn't read/eaten it)
+  - Does not work in shops. This is by design. This userscript could be exploited by using it in shops to restock on rare books and food. Doing so is AGAINST THE RULES for both Neopets and itemDB. And also I'm judging you.
+  - I give up on adding image borders to rows so in auctions, the background becomes a rainbow instead
+- Moves unread/uneaten items to the top in the following pages (you can turn it off for each):
+  - User shops
+  - Inventory
+  - Security Deposit Box
+  - Trading Post (except for the inventory when offering on a lot, where they're moved to the bottom)
+  - Homepage's Read and Eat screens (will be on top for pets you track and bottom for pets you don't)
+- Puts your tracked pets above all others in inventory actions, together with a divider.
+- If you only track one pet for that list, automatically selects it in your inventory screen.
+
+<img width="1237" height="571" alt="image" src="https://github.com/user-attachments/assets/0d855a0a-deb0-44a5-88da-8444f360cfcc" />
+
+<img width="437" height="590" alt="image" src="https://github.com/user-attachments/assets/104982cf-bf35-4b3c-9dac-487b8cfc9389" />
+
+<img width="621" height="748" alt="image" src="https://github.com/user-attachments/assets/a826e748-6f5d-4bd7-a766-a37ab82f1336" />
+
 # [Bigger SVG](https://github.com/saahphire/NeopetsUserscripts/blob/main/biggerSVG.js)
 Resizes a SVG to 1920px wide, if you're seeing it as its own page (the address in your address bar starts with images.neopets.com and ends with .svg)
 
