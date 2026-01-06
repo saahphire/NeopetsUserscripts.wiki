@@ -24,7 +24,7 @@ Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars 
 - Removes the account upgrade area if you're fully upgraded.
 - Converts typed "k" into 000, and "m" into 000000
 
-<img width="1073" alt="Bank screen with all changes" src="https://github.com/user-attachments/assets/9ff24818-9a06-4f38-b685-a6fe7568c4f3" />
+<img alt="Bank screen with all changes" src="https://github.com/user-attachments/assets/9ff24818-9a06-4f38-b685-a6fe7568c4f3" />
 
 # [Battledome Item Logger](https://github.com/saahphire/NeopetsUserscripts/blob/main/bdItemLogger.js)
 - Remembers every item you have received as a prize for battledome fights
