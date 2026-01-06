@@ -7,7 +7,7 @@ My scripts require GM4. That means most extensions are compatible with them.
 
 The following extensions are known to be compatible with my scripts (ordered from most to least recommended):
 - Firefox: [FireMonkey](https://addons.mozilla.org/en-US/firefox/addon/firemonkey/)\*, [ScriptCat](https://addons.mozilla.org/zh-CN/firefox/addon/scriptcat/), [Violentmonkey](https://addons.mozilla.org/en-US/firefox/addon/violentmonkey/), [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/), [Tampermonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
-- Chrome: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+- Chrome, Vivaldi: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
 - Opera, Opera GX: [ScriptCat](https://chromewebstore.google.com/detail/scriptcat/ndcooeababalnlpkfedmmbbbgkljhpjf), [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Tampermonkey](https://addons.opera.com/en/extensions/details/tampermonkey-beta/)
 - iOS Safari: [Stay](https://apps.apple.com/app/id1591620171), [Userscripts](https://apps.apple.com/app/id1463298887)
 - iOS Browsers (not extensions): [Focus](https://apps.apple.com/app/id1631941898)
