@@ -8,7 +8,7 @@ Sends a native browser notification whenever one of these is enabled and happens
 # [Avatars in Reverse Order](https://github.com/saahphire/NeopetsUserscripts/blob/main/avatarsInReverseOrder.js)
 Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars are before normal avatars and the most recent avatars are shown first.
 
-<img width="605" height="788" alt="image" src="https://github.com/user-attachments/assets/565255d8-1527-48c9-ba5b-5b362c6fffeb" />
+<img width="605" alt="An avatar pop-up with reversed order" src="https://github.com/user-attachments/assets/565255d8-1527-48c9-ba5b-5b362c6fffeb" />
 
 # [Another Bank Improvement Script](https://github.com/saahphire/NeopetsUserscripts/blob/main/bankImprovement.js)
 - Adds a "Deposit All" button that deposits every neopoint in your hand
@@ -24,7 +24,7 @@ Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars 
 - Removes the account upgrade area if you're fully upgraded.
 - Converts typed "k" into 000, and "m" into 000000
 
-<img width="1073" height="722" alt="image" src="https://github.com/user-attachments/assets/9ff24818-9a06-4f38-b685-a6fe7568c4f3" />
+<img width="1073" alt="Bank screen with all changes" src="https://github.com/user-attachments/assets/9ff24818-9a06-4f38-b685-a6fe7568c4f3" />
 
 # [Battledome Item Logger](https://github.com/saahphire/NeopetsUserscripts/blob/main/bdItemLogger.js)
 - Remembers every item you have received as a prize for battledome fights
@@ -38,7 +38,7 @@ Both results and filters are in NST. The start filter is inclusive, the end filt
 
 This was originally made for the guild [Keepers of Neopia](https://www.neopets.com/~dezys_baby)'s November 2025 Keeper Kombat challenge, but maybe others will find it useful.
 
-<img width="556" height="295" alt="image" src="https://github.com/user-attachments/assets/85b3c42a-edf9-410c-bd9f-6e9de8afd431" />
+<img width="556" alt="Logger in action" src="https://github.com/user-attachments/assets/85b3c42a-edf9-410c-bd9f-6e9de8afd431" />
 
 # [Book and Food Tracker](https://github.com/saahphire/NeopetsUserscripts/blob/main/bookAndFoodTracker.js)
 - Updates the list of possible books and gourmet food regularly by retrieving itemDB's data
@@ -58,16 +58,16 @@ This was originally made for the guild [Keepers of Neopia](https://www.neopets.c
 - Puts your tracked pets above all others in inventory actions, together with a divider.
 - If you only track one pet for that list, automatically selects it in your inventory screen.
 
-<img width="1237" height="571" alt="image" src="https://github.com/user-attachments/assets/0d855a0a-deb0-44a5-88da-8444f360cfcc" />
+<img width="1237" alt="Inventory screen ordered" src="https://github.com/user-attachments/assets/0d855a0a-deb0-44a5-88da-8444f360cfcc" />
 
-<img width="437" height="590" alt="image" src="https://github.com/user-attachments/assets/104982cf-bf35-4b3c-9dac-487b8cfc9389" />
+<img height="571" alt="Tracked pets have priority when feeding/reading in your inventory" src="https://github.com/user-attachments/assets/104982cf-bf35-4b3c-9dac-487b8cfc9389" />
 
-<img width="621" height="748" alt="image" src="https://github.com/user-attachments/assets/a826e748-6f5d-4bd7-a766-a37ab82f1336" />
+<img height="571" alt="SDB screen ordered" src="https://github.com/user-attachments/assets/a826e748-6f5d-4bd7-a766-a37ab82f1336" />
 
 # [Bigger SVG](https://github.com/saahphire/NeopetsUserscripts/blob/main/biggerSVG.js)
 Resizes a SVG to 1920px wide, if you're seeing it as its own page (the address in your address bar starts with images.neopets.com and ends with .svg)
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bd81436e-71d4-4b0d-882c-71089ae763d6" />
+<img width="1920" alt="A very big SVG image" src="https://github.com/user-attachments/assets/bd81436e-71d4-4b0d-882c-71089ae763d6" />
 
 # [Codestone Tracker](https://github.com/Saah7/NeopetsUserscripts/blob/main/codestoneTracker.js)
 - Remembers which codestones you have in your SDB
@@ -85,29 +85,29 @@ Note: I can't test it in the Ninja Training School. I'm just guessing it might w
 - `pin`: Your PIN, or set it to `''` if you don't have a PIN in the SDB. If you don't want to use your PIN at all, see the configuration above.
 - `locale`: The language you play Neopets in. Only makes a difference in the Quick Sort and SDB pages, which is why Chinese (simplified/traditional), Japanese, and Korean aren't options. As far as I can tell, Quick Sort and the SDB are completely broken for these languages. Possible values are `english`,  `nederlands`, `portugues`, `portugues_ok`, `deutsch`, `francais`, `italiano`, `espanol`, and `espanol_ok`. For Portuguese and Spanish, if the letter í is displayed as í, use the `_ok` variant; if it's displayed as �, use the default variant.
 
-<img width="493" height="301" alt="image" src="https://github.com/user-attachments/assets/bf368a2e-d776-4094-b36f-7b0377fced8e" />
+<img width="493" alt="A pet about to be trained with clickable codestones" src="https://github.com/user-attachments/assets/bf368a2e-d776-4094-b36f-7b0377fced8e" />
 
 # [Count Posts](https://github.com/saahphire/NeopetsUserscripts/blob/main/countPosts.js)
 Adds a button under every board/guild post to start a counter. Once you press it and transverse all pages between then and now, counts how many posts you have made ever since that reference post (inclusive).
 
-<img width="535" height="223" alt="image" src="https://github.com/user-attachments/assets/b3f02dc8-d386-45ca-9743-6c6854ff7fb2" />
-<img width="184" height="332" alt="image" src="https://github.com/user-attachments/assets/b59a5d51-c2b1-4ff4-9ba4-f145cb8cc860" />
+<img height="223" alt="Counter next to a Board post" src="https://github.com/user-attachments/assets/b3f02dc8-d386-45ca-9743-6c6854ff7fb2" />
+<img height="223" alt="Counter next to a guild post" src="https://github.com/user-attachments/assets/b59a5d51-c2b1-4ff4-9ba4-f145cb8cc860" />
 
 # [Daily Quest Links](https://github.com/saahphire/NeopetsUserscripts/blob/main/dailyQuestLinks.js)
 Adds links to the description of each daily quest, leading to pages where you can complete each mission. The "Purchase Item" link is a direct link to the purchase of a 5NP Icy Snowball, with no prior confirmation.
 
-<img width="1023" height="862" alt="image" src="https://github.com/user-attachments/assets/26275fd4-09c1-411e-9188-f861a06f2d37" />
+<img width="1023" alt="Quest tab with links in each task" src="https://github.com/user-attachments/assets/26275fd4-09c1-411e-9188-f861a06f2d37" />
 
 # [Favorite Battledome Opponent](https://github.com/saahphire/NeopetsUserscripts/blob/main/favoriteBDOpponent.js)
 Allows you to favorite opponents in the Battledome and filter by favorited. Has an option to filter by default as soon as you open the fight page.
 
-<img width="561" height="354" alt="image" src="https://github.com/user-attachments/assets/50f27718-3fe9-440c-b3ac-b67dfae21996" />
+<img width="561" alt="Battledome opponents filtered by favorite" src="https://github.com/user-attachments/assets/50f27718-3fe9-440c-b3ac-b67dfae21996" />
 
 # [Gallery Link](https://github.com/saahphire/NeopetsUserscripts/blob/main/galleryLink.js)
 Adds a link to your gallery's "edit description" page under the Shop link.
 
-<img width="114" height="161" alt="image" src="https://github.com/user-attachments/assets/06864e82-8d87-4aec-b6a4-0919a5e06764" />
-<img width="176" height="340" alt="image" src="https://github.com/user-attachments/assets/5f20d812-b1c8-4621-94d8-887bb7b0fc58" />
+<img height="161" alt="Gallery link in the old layout" src="https://github.com/user-attachments/assets/06864e82-8d87-4aec-b6a4-0919a5e06764" />
+<img height="161" alt="Gallery link in the new layout" src="https://github.com/user-attachments/assets/5f20d812-b1c8-4621-94d8-887bb7b0fc58" />
 
 # [Godori Pop-Ups Begone](https://github.com/Saah7/NeopetsUserscripts/blob/main/godoriPopupsBegone.js)
 - Removes every pop-up from the Godori game
@@ -116,7 +116,7 @@ Adds a link to your gallery's "edit description" page under the Shop link.
 - Moves the Godori help text to a collapsible details element
 <details><summary>Like this</summary>This is collapsible</details>
 
-<img width="778" height="157" alt="image" src="https://github.com/user-attachments/assets/c14841d3-3ab5-47ca-91db-7dc3525fa5df" />
+<img width="778" alt="Collapsible Godori log and instructions" src="https://github.com/user-attachments/assets/c14841d3-3ab5-47ca-91db-7dc3525fa5df" />
 
 # [Grarrl Keno Helper](https://github.com/saahphire/NeopetsUserscripts/blob/main/grarrlKenoHelper.js)
 - Autofills the bet of your choice (default 1 NP)
@@ -128,17 +128,17 @@ Adds a link to your gallery's "edit description" page under the Shop link.
 - Instantly shows results once the page loads
 - Adds text next to the page title saying how many guesses you got right
 
-<img width="808" height="707" alt="image" src="https://github.com/user-attachments/assets/9901d0aa-8eb0-414b-bea0-b1879cf847da" /><img width="810" height="706" alt="image" src="https://github.com/user-attachments/assets/eebc2b1b-38f0-4941-b56c-e27edd8f2ed0" />
+<img width="808" alt="'Play Again' button" src="https://github.com/user-attachments/assets/9901d0aa-8eb0-414b-bea0-b1879cf847da" /><img width="810" alt="'Play Again' button with number of right guesses" src="https://github.com/user-attachments/assets/eebc2b1b-38f0-4941-b56c-e27edd8f2ed0" />
 
 # [Grayscale Forgotten Shore](https://github.com/saahphire/NeopetsUserscripts/blob/main/grayscaleForgottenShore.js)
 Makes the Forgotten Shore image black and white when there's nothing to be found.
 
-<img width="811" height="640" alt="image" src="https://github.com/user-attachments/assets/6e9ec389-c2b6-4fc8-b044-9aaa13a444bc" />
+<img width="811" alt="Forgotten Shore image in black and white because there's nothing to be found" src="https://github.com/user-attachments/assets/6e9ec389-c2b6-4fc8-b044-9aaa13a444bc" />
 
 # [Highlight Wearables in Quick Stock](https://github.com/saahphire/NeopetsUserscripts/blob/main/highlightWearablesInQuickStock.js)
 Makes the background color of any wearables in your Quick Stock blue (the same shade as in your SDB). If you set autoSelectCloset to true, automatically selects "Closet" for all of them.
 
-<img width="808" height="148" alt="image" src="https://github.com/user-attachments/assets/ba03385e-819c-455e-a41e-a430f3a97539" />
+<img width="808" alt="Wearable items are auto selected as Closet and have a blue background" src="https://github.com/user-attachments/assets/ba03385e-819c-455e-a41e-a430f3a97539" />
 
 # [Improve Page Titles](https://github.com/saahphire/NeopetsUserscripts/blob/main/improvePageTitles.js)
 - Removes the prefix "Neopets - " from each page title (the tab/window's name)
@@ -148,7 +148,7 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 - Renames your Shop Wizard title to "SW - Item Name"
 - Adds the pet's name to the title when editing its petpage or petlookup
 
-<img width="1046" height="362" alt="image" src="https://github.com/user-attachments/assets/6dcc6668-accc-4790-a516-b0b24bc83e7a" />
+<img width="1046" alt="A Neoboard's topic's tab page title, on page 5 of 21, is changed to 'Ban the transphobes [5/21]'" src="https://github.com/user-attachments/assets/6dcc6668-accc-4790-a516-b0b24bc83e7a" />
 
 # [Lottery Numbers Generator](https://github.com/saahphire/NeopetsUserscripts/blob/testing/lottery.js)
 - Generates numbers for you to play in the lottery
@@ -158,7 +158,7 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 - Adds both buttons to a fixed location so you don't have to move your mouse between tickets
 - Makes both buttons unclickable while the server is processing your request so it doesn't give you an error page
 
-<img width="597" height="618" alt="image" src="https://github.com/user-attachments/assets/6268f777-b169-447f-92dc-b6163b1c0992" />
+<img width="597" alt="19 random lottery tickets (plus my lucky ticket) and a disable button for generating more because 20 is the limit" src="https://github.com/user-attachments/assets/6268f777-b169-447f-92dc-b6163b1c0992" />
 
 # [Move BD Pets to Top](https://github.com/saahphire/NeopetsUserscripts/blob/main/moveBDPetsToTop.js)
 - Orders pets by these statuses: Completed training > Awaiting payment > Not training > Currently training
@@ -167,7 +167,7 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 - Moves favorite pets to the top of each status, or has favorite pets act like a separate status that comes first
 - Scrolls your page to a pet's new location once you favorite/unfavorite them (can be turned off)
 
-<img width="612" height="901" alt="image" src="https://github.com/user-attachments/assets/937fcec5-df8f-4757-97a8-9f5b13147c23" />
+<img width="612" alt="Pets with 'Unfavorite' next to their names are on top of every other pet" src="https://github.com/user-attachments/assets/937fcec5-df8f-4757-97a8-9f5b13147c23" />
 
 # [Muted Wheels](https://github.com/saahphire/NeopetsUserscripts/blob/main/mutedWheels.js)
 Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-tic sound and don't create an audio element for each tic.
@@ -175,17 +175,17 @@ Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-t
 # [Outbox](https://github.com/saahphire/NeopetsUserscripts/blob/main/outbox.js)
 Stores and displays your last 100 sent neomails.
 
-<img width="811" height="294" alt="image" src="https://github.com/user-attachments/assets/f717d5ed-fa0a-4365-a284-3ee928105377" />
+<img width="811" alt="The outbox screen, showing a sent neomail including recipient, date, subject and message." src="https://github.com/user-attachments/assets/f717d5ed-fa0a-4365-a284-3ee928105377" />
 
 # [Pet Page Save Changes](https://github.com/saahphire/NeopetsUserscripts/blob/main/petpageSaveChanges.js)
 Moves the "Save Changes" button when previewing a pet page so it's always visible in the top left corner of the screen
 
-<img width="498" height="342" alt="image" src="https://github.com/user-attachments/assets/d38736e8-abfa-4c48-bd2d-77aee026e8ef" />
+<img width="498" alt="Big 'Save Changes' button on top left corner of screen" src="https://github.com/user-attachments/assets/d38736e8-abfa-4c48-bd2d-77aee026e8ef" />
 
 # [Quest Improvements](https://github.com/saahphire/NeopetsUserscripts/blob/main/questImprovements.js)
 Adds an estimated price (taken from itemDB) to items requested by any quest in the website, including random faerie quests. Adds a link to the Shop Wizard in the item's name. Remembers the Esophagor's answers and autofills them for the Brain Tree. Adds a button to and from the Esophagor/Brain Tree.
 
-<img width="780" height="662" alt="image" src="https://github.com/user-attachments/assets/f82c3d30-8384-423c-88c2-60a391d447fa" />
+<img width="780" alt="Esophagor quest page with a price estimate and a button to go to the Brain Tree" src="https://github.com/user-attachments/assets/f82c3d30-8384-423c-88c2-60a391d447fa" />
 
 # [Quicker Fishing Vortex Pet Change](https://github.com/saahphire/NeopetsUserscripts/blob/main/quickerFishingPetChange.js)
 - Adds buttons to quickly change pets at Ye Olde Fishing Vortex.
@@ -194,7 +194,7 @@ Adds an estimated price (taken from itemDB) to items requested by any quest in t
 - Adds a nice spinner while changing pets.
 - Makes it clear which pet is your active right now.
 
-<img width="643" height="369" alt="image" src="https://github.com/user-attachments/assets/c180811d-5eaa-4ccb-9121-3a358f78643c" />
+<img width="643" alt="A collection of pet images under 'Cast Your Line Again'. All are greyscale except the active pet." src="https://github.com/user-attachments/assets/c180811d-5eaa-4ccb-9121-3a358f78643c" />
 
 # [Remove Premium Reminders](https://github.com/saahphire/NeopetsUserscripts/blob/main/removePremiumReminders.js)
 Removes most of the reminders throughout the website that Premium includes a feature you don't have. This doesn't touch any ads.
@@ -214,7 +214,7 @@ Requires two external libraries.
 - Allows you to pick the maximum icon size for icons, but note that since evrything, including icon spacing, is based on that size, increasing it when you have too many icons will make the icons smaller (!)
 - Allows you to drag and drop buttons in the Settings window to adjust their order in real time
 
-<img width="1317" height="1000" alt="image" src="https://github.com/user-attachments/assets/83d3d365-248e-425e-b6bb-041ca960d8d0" />
+<img width="1317" alt="Sidebar preview with its notebook feature open" src="https://github.com/user-attachments/assets/83d3d365-248e-425e-b6bb-041ca960d8d0" />
 
 # [Store All](https://github.com/saahphire/NeopetsUserscripts/blob/main/storeAll.js)
 - Selects "Closet" for every wearable item in your quickstock
@@ -224,9 +224,4 @@ Requires two external libraries.
 It doesn't conflict with my other script, Highlight Wearables in Quick Stock. As always, click twice on a radio
 button to cancel the item's placement in your deposit.
 
-<img width="823" height="428" alt="image" src="https://github.com/user-attachments/assets/ec4f0e4f-a876-4f56-a53a-856bd4d76b20" />
-
-# [Trading Post Buttons](https://github.com/saahphire/NeopetsUserscripts/blob/main/tradingPostButtons.js)
-Adds two buttons next to every username in the Trading Post: one to see more trades by that user, another to neomail them.
-
-<img width="491" height="148" alt="image" src="https://github.com/user-attachments/assets/f96b2b59-4070-447a-8034-6b6111244be4" />
+<img width="823" alt="Quick Stock with all items set to either Deposit or Closet" src="https://github.com/user-attachments/assets/ec4f0e4f-a876-4f56-a53a-856bd4d76b20" />
