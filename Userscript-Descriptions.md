@@ -93,6 +93,9 @@ Adds a button under every board/guild post to start a counter. Once you press it
 <img height="223" alt="Counter next to a Board post" src="https://github.com/user-attachments/assets/b3f02dc8-d386-45ca-9743-6c6854ff7fb2" />
 <img height="223" alt="Counter next to a guild post" src="https://github.com/user-attachments/assets/b59a5d51-c2b1-4ff4-9ba4-f145cb8cc860" />
 
+# [Customization Load Fix](https://github.com/saahphire/NeopetsUserscripts/blob/main/customizationLoadFix.js)
+Removes the Cloud Jubjub loading screen when opening a pet's customization screen.
+
 # [Daily Quest Links](https://github.com/saahphire/NeopetsUserscripts/blob/main/dailyQuestLinks.js)
 Adds links to the description of each daily quest, leading to pages where you can complete each mission. The "Purchase Item" link is a direct link to the purchase of a 5NP Icy Snowball, with no prior confirmation.
 
@@ -150,6 +153,9 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 
 <img alt="A Neoboard's topic's tab page title, on page 5 of 21, is changed to 'Ban the transphobes [5/21]'" src="https://github.com/user-attachments/assets/6dcc6668-accc-4790-a516-b0b24bc83e7a" />
 
+# [Jhudora Avatar Failsafe](https://github.com/saahphire/NeopetsUserscripts/blob/main/jhudoraAvatarFailsafe.js)
+Hides a quest inside a details element and colors the background when you're on Jhudora's quest #26.
+
 # [Lottery Numbers Generator](https://github.com/saahphire/NeopetsUserscripts/blob/testing/lottery.js)
 - Generates numbers for you to play in the lottery
 - Ensures these numbers are only repeated the minimum possible amount of times between different tickets
@@ -171,6 +177,9 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 
 # [Muted Wheels](https://github.com/saahphire/NeopetsUserscripts/blob/main/mutedWheels.js)
 Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-tic sound and don't create an audio element for each tic.
+
+# [No Reload on Random Events](https://github.com/saahphire/NeopetsUserscripts/blob/main/noReloadOnRandomEvent.js)
+Fires a pop-up alert asking if you're sure you want to exit a page if it contains a random event
 
 # [Outbox](https://github.com/saahphire/NeopetsUserscripts/blob/main/outbox.js)
 Stores and displays your last 100 sent neomails.
@@ -225,3 +234,8 @@ It doesn't conflict with my other script, Highlight Wearables in Quick Stock. As
 button to cancel the item's placement in your deposit.
 
 <img alt="Quick Stock with all items set to either Deposit or Closet" src="https://github.com/user-attachments/assets/ec4f0e4f-a876-4f56-a53a-856bd4d76b20" />
+
+# [Dress To Impress: Auto Compare](https://github.com/saahphire/NeopetsUserscripts/blob/main/DTIAutoCompare.js)
+Turns the "Compare!" feature on by default when visiting someone else's profile (click the usual button to turn it off), colors the background rewd if there's no valid potential trade, and hides every category without an item you want or own. As a bonus, fixes their bug where the search box's results are under some other elements.
+
+<img alt="Dress to Impress page with only relevant items being compared" src="https://github.com/user-attachments/assets/6d096274-9b3e-451c-98f4-99978d9122f9" />
