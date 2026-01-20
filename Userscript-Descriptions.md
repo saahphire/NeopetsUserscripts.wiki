@@ -7,11 +7,6 @@ Sends a native browser notification whenever one of these is enabled and happens
 
 <img alt="Heavily censored alert about a guild post" src="https://github.com/user-attachments/assets/6e9c5a9d-11eb-47ac-9d4a-2f5214e51a95" />
 
-# [Avatars in Reverse Order](https://github.com/saahphire/NeopetsUserscripts/blob/main/avatarsInReverseOrder.js)
-Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars are before normal avatars and the most recent avatars are shown first.
-
-<img alt="An avatar pop-up with reversed order" src="https://github.com/user-attachments/assets/565255d8-1527-48c9-ba5b-5b362c6fffeb" />
-
 # [Another Bank Improvement Script](https://github.com/saahphire/NeopetsUserscripts/blob/main/bankImprovement.js)
 - Adds a "Deposit All" button that deposits every neopoint in your hand
 - Adds a "Deposit Round" button that deposits the biggest possible multiple of 10,000 neopoints. If you have 123,456 neopoints, clicking it deposits 120,000 neopoints and leaves you with 3,456 neopoints on hand.
@@ -27,6 +22,11 @@ Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars 
 - Converts typed "k" into 000, and "m" into 000000
 
 <img alt="Bank screen with all changes" src="https://github.com/user-attachments/assets/9ff24818-9a06-4f38-b685-a6fe7568c4f3" />
+
+# [Avatars in Reverse Order](https://github.com/saahphire/NeopetsUserscripts/blob/main/avatarsInReverseOrder.js)
+Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars are before normal avatars and the most recent avatars are shown first.
+
+<img alt="An avatar pop-up with reversed order" src="https://github.com/user-attachments/assets/565255d8-1527-48c9-ba5b-5b362c6fffeb" />
 
 # [Battledome Item Logger](https://github.com/saahphire/NeopetsUserscripts/blob/main/bdItemLogger.js)
 - Remembers every item you have received as a prize for battledome fights
