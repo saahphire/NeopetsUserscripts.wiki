@@ -98,6 +98,8 @@ Adds a button under every board/guild post to start a counter. Once you press it
 # [Customization Load Fix](https://github.com/saahphire/NeopetsUserscripts/blob/main/customizationLoadFix.js)
 Removes the Cloud Jubjub loading screen when opening a pet's customization screen.
 
+<img alt="Customization screen loading without a loading Jubjub overlay" src="https://github.com/user-attachments/assets/9e6f7a53-830e-44f2-b7d4-caeb18c8b365" />
+
 # [Daily Quest Links](https://github.com/saahphire/NeopetsUserscripts/blob/main/dailyQuestLinks.js)
 Adds links to the description of each daily quest, leading to pages where you can complete each mission. The "Purchase Item" link is a direct link to the purchase of a 5NP Icy Snowball, with no prior confirmation.
 
