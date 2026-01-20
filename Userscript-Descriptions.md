@@ -5,6 +5,8 @@ Sends a native browser notification whenever one of these is enabled and happens
 - You refresh the page in a board topic and there's a new post in it
 - You get a random event
 
+<img alt="Heavily censored alert about a guild post" src="https://github.com/user-attachments/assets/6e9c5a9d-11eb-47ac-9d4a-2f5214e51a95" />
+
 # [Avatars in Reverse Order](https://github.com/saahphire/NeopetsUserscripts/blob/main/avatarsInReverseOrder.js)
 Reverses the order in the Neoboards Preferences avatar pop-up so secret avatars are before normal avatars and the most recent avatars are shown first.
 
