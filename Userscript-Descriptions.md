@@ -189,6 +189,8 @@ Mutes all wheels (Excitement, Knowledge, etc.) so they don't make that tic-tic-t
 
 # [No Reload on Random Events](https://github.com/saahphire/NeopetsUserscripts/blob/main/noReloadOnRandomEvent.js)
 Fires a pop-up alert asking if you're sure you want to exit a page if it contains a random event
+<img alt="The pop-up and a random event" src="https://github.com/user-attachments/assets/7d4146b5-08e2-4388-93c8-7c435908d782" />
+<img width="1388" height="1012" alt="vivaldi_psXDAPi4cS" src="https://github.com/user-attachments/assets/4840172b-ca72-400d-aed0-549286093224" />
 
 # [Outbox](https://github.com/saahphire/NeopetsUserscripts/blob/main/outbox.js)
 Stores and displays your last 100 sent neomails.
