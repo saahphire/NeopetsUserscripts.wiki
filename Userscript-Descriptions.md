@@ -160,6 +160,11 @@ Makes the background color of any wearables in your Quick Stock blue (the same s
 # [Jhudora Avatar Failsafe](https://github.com/saahphire/NeopetsUserscripts/blob/main/jhudoraAvatarFailsafe.js)
 Hides a quest inside a details element and colors the background when you're on Jhudora's quest #26.
 
+<img alt="Colored background and warning before starting Jhudora's 26th quest" src="https://github.com/user-attachments/assets/566df7df-73e2-4c8f-8bba-1a66e721bf70" />
+<img alt="Hidden quest" src="https://github.com/user-attachments/assets/be3d0b5a-7ed4-49c7-81c9-13cc2e464ec7" />
+<img alt="Unhidden quest" src="https://github.com/user-attachments/assets/d90defc7-5ef0-422f-98c0-c57d3b5f77b2" />
+
+
 # [Lottery Numbers Generator](https://github.com/saahphire/NeopetsUserscripts/blob/testing/lottery.js)
 - Generates numbers for you to play in the lottery
 - Ensures these numbers are only repeated the minimum possible amount of times between different tickets
