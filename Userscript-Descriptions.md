@@ -164,6 +164,11 @@ Hides a quest inside a details element and colors the background when you're on 
 <img alt="Hidden quest" src="https://github.com/user-attachments/assets/be3d0b5a-7ed4-49c7-81c9-13cc2e464ec7" />
 <img alt="Unhidden quest" src="https://github.com/user-attachments/assets/d90defc7-5ef0-422f-98c0-c57d3b5f77b2" />
 
+# [Kacheek Seek Fix](https://github.com/saahphire/NeopetsUserscripts/blob/main/kacheekSeekFix.js)
+- Fixes all Kacheek Seek locations that were broken in Chromium-based browsers because of the HTTPS migration
+- Adds a list of links to each hiding spot for your convenience
+
+<img alt="Playing in a formerly unplayable location" src="https://github.com/user-attachments/assets/ee06b4e2-9125-4fc8-879d-ee8fb30bb2a6" />
 
 # [Lottery Numbers Generator](https://github.com/saahphire/NeopetsUserscripts/blob/testing/lottery.js)
 - Generates numbers for you to play in the lottery
