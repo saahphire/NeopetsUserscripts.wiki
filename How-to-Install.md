@@ -18,6 +18,7 @@ The following extensions are known to be compatible with my scripts (ordered fro
 I can't make a guide for Mac. Steps might be similar to the iOS guides.
 
 # Adding a New Userscript (Desktop)
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VvFGGiIpL3Q?si=K-uyvVbo0dtX4k2F" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <img width="256" height="137" alt="image" src="https://github.com/user-attachments/assets/e5b28773-9040-48f8-ac3d-99b80b2ebabb" />
 
 1. Copy the script you want by clicking the copy button on the top right of the code
